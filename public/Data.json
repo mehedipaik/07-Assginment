@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "items": "Camera",
+    "title": "Vintage Leica M3 Camera",
+    "cover": "https://i.postimg.cc/T3wbqBvq/Bid1-min.png",
+    "current_bid":2085,
+    "time_left": "2 days left",
+    "bid_now": 350
+  },
+  {
+    "id": 2,
+    "items": "Guiter",
+    "title": "1965 Gibson SG Standard Electric Guitar",
+    "cover": "https://i.postimg.cc/fTMqZWYL/Bid2-min.png",
+    "current_bid":2085 ,
+    "time_left": "2 days left",
+    "bid_now": 400
+  },
+  {
+    "id": 3,
+    "items": "Gaming Console",
+    "title": "Original Apple Macintosh 128K (1984)",
+    "cover": "https://i.postimg.cc/vB4mjdZm/Bid3-min.png",
+    "current_bid": 2085,
+    "time_left": "2 days left",
+    "bid_now": 650
+  },
+  {
+    "id": 4,
+    "items": "Watch",
+    "title": "Rolex Submariner 16610",
+    "cover": "https://i.postimg.cc/ryfx0qvF/Bid4-min.png",
+    "current_bid": 2085,
+    "time_left": "2 days left",
+    "bid_now": 320
+  },
+  {
+    "id": 5,
+    "items": "Gatsbay",
+    "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+    "cover": "https://i.postimg.cc/Gt6pFgFq/Bid6-min.png",
+    "current_bid":2085,
+    "time_left": "2 days left",
+    "bid_now": 850
+  },
+  {
+    "id": 6,
+    "items": "Chair",
+    "title": "Mid-Century Modern Eames Lounge Chair",
+    "cover": "https://i.postimg.cc/dVRwSVRT/Bid5-min.png",
+    "current_bid": 2085,
+    "time_left": "2 days left",
+    "bid_now": 180
+  },
+  {
+    "id": 7,
+    "items": "Print",
+    "title": "Banksy Original Screen Print",
+    "cover": "https://i.postimg.cc/g0Brc0wG/Bid7-min.png",
+    "current_bid": 2085,
+    "time_left": "2 days left",
+    "bid_now": 1100
+  }
+]
